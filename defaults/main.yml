@@ -1,6 +1,6 @@
 ---
 # defaults file for eksctl
-eksctl_ver: v0.233.0
+eksctl_ver: v0.234.0
 eksctl_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -2892,3 +2892,17 @@ eksctl_checksums:
     Windows_amd64: sha256:d81c3097ee0e19b93cabf21fe40d4e4e075de0a98d9adb7ad1abd20eadd152bc
     # https://github.com/weaveworks/eksctl/releases/download/v0.233.0/eksctl_Windows_arm64.zip
     Windows_arm64: sha256:1dcd09ffe713e2e2e813d04ac51c7fa7de0c39928feba0ca587e78a4eef14a49
+  # https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_checksums.txt
+  v0.234.0:
+    # https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:825a37e2474c65289114f480ecdc936a54cb21585f960efbd0b15456b7fc907a
+    # https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:1b12a15cf87cff962c8089beac18a4878d805656885dc77d4f0c554bae946ad8
+    # https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:d79a3fb8f60031685b685718d4fcf7ca11cc55f1eb35e441c95a8f4c57c8dae2
+    # https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:fbea99d793395e5931e9403974f375b66f8d67dba87cd5c89e94b46b3729da6e
+    # https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_Windows_amd64.zip
+    Windows_amd64: sha256:cbb99d8451fe0bb1287505276cada91c40ac2dfb213989d071f914d8251e75d1
+    # https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip
+    Windows_arm64: sha256:e369cf746a8d8fac73e0fdd38339163d005c4adcd04a7284f3877160d0bc113c
